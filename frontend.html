@@ -7,31 +7,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-50 min-h-screen flex flex-col items-center py-8">
-    <div class="flex flex-col md:flex-row gap-8 w-full justify-center items-start">
-        <div class="w-full max-w-md bg-white rounded-lg shadow-md p-8 mb-8 md:mb-0">
-            <h1 class="text-2xl font-bold text-center mb-6 text-indigo-700">Iris Flower Prediction</h1>
-            <form id="prediction-form" class="space-y-4">
-                <label class="block">
-                    <span class="text-gray-700">Sepal Length</span>
-                    <input type="number" step="any" id="sepal_length" required class="mt-1 block w-full rounded border-gray-300 shadow-sm focus:ring-indigo-500 focus:border-indigo-500"/>
-                </label>
-                <label class="block">
-                    <span class="text-gray-700">Sepal Width</span>
-                    <input type="number" step="any" id="sepal_width" required class="mt-1 block w-full rounded border-gray-300 shadow-sm focus:ring-indigo-500 focus:border-indigo-500"/>
-                </label>
-                <label class="block">
-                    <span class="text-gray-700">Petal Length</span>
-                    <input type="number" step="any" id="petal_length" required class="mt-1 block w-full rounded border-gray-300 shadow-sm focus:ring-indigo-500 focus:border-indigo-500"/>
-                </label>
-                <label class="block">
-                    <span class="text-gray-700">Petal Width</span>
-                    <input type="number" step="any" id="petal_width" required class="mt-1 block w-full rounded border-gray-300 shadow-sm focus:ring-indigo-500 focus:border-indigo-500"/>
-                </label>
-                <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700 transition">Predict</button>
-            </form>
-            <h2 id="result" class="text-center mt-4 text-lg font-semibold text-green-600"></h2>
-        </div>
-
+    
         <div class="w-full max-w-md bg-white rounded-lg shadow-md p-8">
             <h1 class="text-2xl font-bold text-center mb-6 text-indigo-700">Get Measurements and Image by Class Name</h1>
             <form id="class-form" class="space-y-4">
